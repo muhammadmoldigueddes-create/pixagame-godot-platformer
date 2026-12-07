@@ -6,16 +6,23 @@ A 2D platformer built with Godot 4.6. Explore the level, collect coins, avoid a 
 
 1. Install Godot 4.6.
 2. Import this repository's `project.godot` in the Godot Project Manager.
-3. Run the project (the main scene is `scenes/game.tscn`).
+3. Run the project; the main scene is `scenes/game.tscn`.
+
+## Controls
+
+- Move: A / D or the left / right arrow keys.
+- Jump: Space.
 
 ## Project layout
 
-- `scenes/` contains the game, player, coin, slime, kill-zone, and platform scenes.
-- `script/` contains gameplay scripts, including the coin and slime behavior.
-- `assets/` contains sprites, sounds, music, and fonts. The sounds and music are currently included as assets but are not yet used by the game.
+- `scenes/` contains game scenes and scene-local scripts.
+- `script/` contains the coin and slime scripts.
+- `assets/` contains sprites, sounds, music, and fonts.
 
-The platform scene is currently named `platfrom.tscn` and scripts live in both `scenes/` and `script/`. These names and locations are retained because scene resources refer to their paths. Rename or reorganize them from Godot and update all references together.
+The `platfrom.tscn` filename has been corrected to `platform.tscn`, and scripts have been reorganized into `script/` with resource references updated.
 
-## Asset credits and licenses
+## Asset credits
 
-The original source or license for the included sprites, sounds, and music has not yet been verified. Before redistributing the project, identify the asset pack, confirm its license permits the intended use, and credit the authors here. Do not assume that an asset is free to use solely because it is available online.
+This project uses [Brackeys' Platformer Bundle](https://brackeysgames.itch.io/brackeys-platformer-bundle), including the sprites and other bundled asset files.
+
+The bundle is distributed under **Creative Commons Zero (CC0)**: the assets may be used, adapted, and redistributed without attribution, although credit is retained here for discoverability.
